@@ -9,7 +9,7 @@ This WordPress plugin requires a Narnoo account and at least one set of API keys
 5. Install ShortCodes
 
 ## How to get operator and product ID
-Lnk
+[How to get supplier ID information](https://github.com/Narnoocom/Narnoo-Widget-WordPress-Plugin/wiki/How-to-get-Narnoo-operator-and-product-ID's)
 
 ## Additional Information
 Additional information on configuring each widget can be found within your Narnoo account under Settings->Widgets
