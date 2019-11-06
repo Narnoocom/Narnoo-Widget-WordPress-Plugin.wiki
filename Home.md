@@ -6,7 +6,7 @@ This WordPress plugin requires a Narnoo account and at least one set of API keys
 2. [Create Narnoo API Keys](https://github.com/Narnoocom/Narnoo-Widget-WordPress-Plugin/wiki/Create-Narnoo-API-key)
 3. [Install WordPress Plugin](https://www.wpbeginner.com/beginners-guide/step-by-step-guide-to-install-a-wordpress-plugin-for-beginners/)
 4. [Configure Plugin](https://github.com/Narnoocom/Narnoo-Widget-WordPress-Plugin/wiki/Configure-Plugin)
-5. ShortCodes
+5. [ShortCodes](https://github.com/Narnoocom/Narnoo-Widget-WordPress-Plugin/wiki/ShortCode-Information)
 
 ## How to get operator and product ID
 [How to get supplier ID information](https://github.com/Narnoocom/Narnoo-Widget-WordPress-Plugin/wiki/How-to-get-Narnoo-operator-and-product-ID's)
