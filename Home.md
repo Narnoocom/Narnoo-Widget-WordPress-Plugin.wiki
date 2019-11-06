@@ -3,7 +3,7 @@
 This WordPress plugin requires a Narnoo account and at least one set of API keys created.
 ## Contents
 1. Get Plugin
-2. Create Narnoo API Keys
+2. [Create Narnoo API Keys](https://github.com/Narnoocom/Narnoo-Widget-WordPress-Plugin/wiki/Create-Narnoo-API-key)
 3. Install plugin
 4. Configure Plugin
 5. Install ShortCodes
