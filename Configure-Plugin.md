@@ -24,6 +24,6 @@ Within the template page you can use the following condition to only show the sh
 
 ```php
 if(!empty($operatorId) && !empty($bookingId)){   
-   echo do_shortcode("[widget_short]");
+   echo do_shortcode("[narnoo_booking operator_id=".$operatorId." booking_id=".$bookingId."]");
 }
 ```
