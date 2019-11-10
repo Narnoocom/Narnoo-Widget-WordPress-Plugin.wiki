@@ -32,7 +32,7 @@ This ShortCode outputs a single button which will allow the user to select dates
 ![Widget Booking Button](https://s3.amazonaws.com/staticdn.narnoo.com/assets/Booking-Button.jpg)
 
 ```
-[narnoo_booking_button operator_id=123 product_id=123]
+[narnoo_booking_button operator_id=123 booking_id=123]
 ```
 
 #### ShortCode Properties
@@ -41,7 +41,7 @@ This ShortCode outputs a single button which will allow the user to select dates
 |------------|---|
 |   `div` | <small>This the element ID where the widget will be rendered.</small> |
 | `operator_id` | `**required**` <small>This is the widget `operator_id` to authorize for API request</small>  |
-| `product_id` | `**required**` <small>This is the widget `product_id` to authorize for API request</small>  |
+| `booking_id` | `**required**` <small>This is the widget `booking_id` to authorize for API request</small>  |
 |   `label` | <small>Button label or caption</small> |
 | `variant`  | <small> Default options are: `main`, `green` ,`blue` ,`orange` ,`navy` ,`yellow` ,`peach` ,`red` ,`beige` ,`cyan` ,`celadon` ,`brown` ,`cherry` ,`purple` ,`olive`</small> |
 | `size` | <small>This attribute specifies the size of the button. Setting this attribute will change the height and padding of a button.</small>  |
@@ -59,7 +59,7 @@ This ShortCode outputs detailed product options on the page.
 ![Widget Booking Display](https://s3.amazonaws.com/staticdn.narnoo.com/assets/widget-booking-display.jpg) 
 
 ```
-[narnoo_booking operator_id=123 product_id=123]
+[narnoo_booking operator_id=123 booking_id=123]
 ```
 
 #### ShortCode Properties
@@ -68,7 +68,7 @@ This ShortCode outputs detailed product options on the page.
 |------------|---|
 |   `div` | <small>This the element ID where the widget will be rendered.</small> |
 | `operator_id` | `**required**`  <small>This is the widget `operator_id` to authorize for API request</small>  |
-| `product_id` | `**required**` <small>This is the widget `product_id` to authorize for API request</small>  |
+| `booking_id` | `**required**` <small>This is the widget `booking_id` to authorize for API request</small>  |
 | `hide_datepicker` | <small>If `true`, widget will hide a datepicker as part of filtering. </small>  |
 | `show_gallery` | <small>If `true`, widget will display a carousel of images or a featured image for additional display of information. </small>  |
 | `show_pricing` | <small>If `true`, widget will display a list of selected product option prices </small>  |
