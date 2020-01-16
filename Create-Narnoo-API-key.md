@@ -9,3 +9,5 @@ Navigate to Settings --> Developer API
 ![Developer API list](https://s3.amazonaws.com/staticdn.narnoo.com/assets/widget-keys.jpg)
 
 ![Narnoo create api](https://s3.amazonaws.com/staticdn.narnoo.com/assets/widget-create-api.jpg)
+
+The information entered in this page is used as a guide for your records and our analytics.
