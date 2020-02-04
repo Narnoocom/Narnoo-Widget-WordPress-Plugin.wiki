@@ -79,6 +79,9 @@ This ShortCode outputs detailed product options on the page.
 | `button_variant` | <small> Default options are: `main`, `green` ,`blue` ,`orange` ,`navy` ,`yellow` ,`peach` ,`red` ,`beige` ,`cyan` ,`celadon` ,`brown` ,`cherry` ,`purple` ,`olive`</small>  |
 | `button_expand` | <small>This attribute lets you specify how wide the button should be. By default, buttons are inline blocks, but setting this attribute will change the button to a full-width block element.</small>  |
 | `button_fill` | <small>This attributes determines the background and border color of the button. By default, buttons have a solid background unless the button is inside of a toolbar, in which case it has a transparent background. Options are `clear`, `outline`, `default`</small>  |
+| `datepicker_type` | <small>This attribute manages the date range selection options. Default is range. Options are `range`, `single`</small>  |
+| `datepicker_postion` | <small>This attribute manages which side the date popup opens on in the widget. Default is left. Options are `left`, `center`,`right`</small>  |
+| `datepicker_drops` | <small>This attribute manages which way the the date popup drops opens on in the widget. Default is down. Options are `down`, `up`</small>  |
 
 #### For detailed explanation
 [Booking Widget Properties](https://github.com/Narnoocom/Narnoo-Embed-Widget-Guide/blob/master/widget/README.md)
